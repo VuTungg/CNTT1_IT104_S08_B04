@@ -70,22 +70,6 @@ h2 {
   font-size: 1.125rem;
 }
 
-/* Thẻ sản phẩm */
-.product-card {
-  width: 21rem;
-  margin: 0 auto 1.5rem;
-  padding: 1.25rem;
-  border: 1px solid #e6dfd2;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(29, 53, 87, 0.15);
-  background-color: #ffffff;
-}
-
-.product-card img {
-  width: 280px;
-  height: 175px;
-}
-
 .product-name {
   margin-top: 0.75rem;
   font-family: Quicksand, Arial, sans-serif;
